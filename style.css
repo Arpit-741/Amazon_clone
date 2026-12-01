@@ -6,7 +6,7 @@
 
 .navbar{
     background-color: #0f1111;
-    height: 60px;
+    height: 80px;
     color: white;
     display: flex;
     justify-content: space-evenly;
@@ -108,7 +108,7 @@
 }
 
 .search-icon{
-    height: 50px;
+    height: 40px;
     width: 55px;
     background-color: #febd69;
     border-top-right-radius: 4px;
