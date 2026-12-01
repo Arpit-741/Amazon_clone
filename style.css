@@ -84,16 +84,6 @@
     }
 }
 
-@media (max-width: 768px) and (min-width: 100px) {
-    .nav-search{
-        width: 200px;
-    }
-    .logo{
-        height: 30px;
-        width: 30px;
-    }
-}
-
 .search-select{
     height: 40px;
     width: 60px;
