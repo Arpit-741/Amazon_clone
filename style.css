@@ -78,6 +78,22 @@
     padding: 0px;
 }
 
+@media (max-width: 1000px) and (min-width: 768px) {
+    .nav-search{
+        width: 400px;
+    }
+}
+
+@media (max-width: 768px) and (min-width: 100px) {
+    .nav-search{
+        width: 200px;
+    }
+    .logo{
+        height: 15px;
+        width: 50px;
+    }
+}
+
 .search-select{
     height: 40px;
     width: 60px;
