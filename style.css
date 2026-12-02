@@ -134,10 +134,16 @@
     border: 1px solid orange;
 }
 
+/* Box 4 */
+
 .nav-1st{
     color: #CCCCCC;
     font-size: 14px;
     height: 14px;
+}
+
+#login-link{
+    color: white;
 }
 
 .nav-2nd{
